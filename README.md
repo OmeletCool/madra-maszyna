@@ -1,0 +1,2 @@
+# madra maszyna
+тг
