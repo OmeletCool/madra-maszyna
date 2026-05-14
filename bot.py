@@ -374,7 +374,6 @@ async def approve_moderator(callback):
                         f"🌐 Сайт: {SITE_URL}/login\n"
                         f"🆔 Логин: `{data['login']}`\n"
                         f"🔑 Пароль: `{temp_password}`\n\n"
-                        "⚠️ **Смените пароль после первого входа!**"
                     ),
                     parse_mode=ParseMode.MARKDOWN
                 )
